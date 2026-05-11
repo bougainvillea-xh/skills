@@ -5,7 +5,7 @@
     },
     "metadata": {
         "description": "A curated collection of agent skills covering visual web design, local knowledge-base retrieval, and GPT Image 2 image generation.",
-        "version": "0.2.0"
+        "version": "0.2.1"
     },
     "plugins": [
         {
@@ -14,7 +14,7 @@
             "source": "./",
             "strict": false,
             "skills": [
-                "./skills/web-design-engineer"
+                "./web-design-engineer"
             ]
         },
         {
@@ -23,7 +23,7 @@
             "source": "./",
             "strict": false,
             "skills": [
-                "./skills/rag-skill"
+                "./rag-skill"
             ]
         },
         {
@@ -32,7 +32,7 @@
             "source": "./",
             "strict": false,
             "skills": [
-                "./skills/gpt-image-2"
+                "./gpt-image-2"
             ]
         }
     ]
